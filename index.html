@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header id="loginpage">
+        <h1 id="title">Happy Birthday My Sweet Sister</h1><br><br>
+        <form action="" method="get">
+            <label for="login">Enter a Name 
+                <input type="text" id="login" name="yourname" placeholder="Your Name">
+            </label><br><br>
+            <label for="bro">Your Brother Name
+                <input type="text" id="bro" name="brother" placeholder="Enter Your Brother Name">
+            </label><br><br>
+
+            <button type="button" onclick="checking()" id="submit"> submit</button>
+            <p id="note">Name is (Atchaya) and Brother name is (Manoj)</p>
+        
+        </form>
+    </header>
+    <script>
+        function checking(){
+            let a=document.getElementById("login").value;
+            let b=document.getElementById("bro").value;
+            if(a==="Atchaya" && b==="Manoj"){
+                window.location.href="./card.html"
+
+            }else{
+                alert("Enter valid Name and Brother Name")
+            }
+        }
+    </script>
+</body>
+</html>
